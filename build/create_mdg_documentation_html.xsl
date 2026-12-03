@@ -25,7 +25,7 @@
     
     <xsl:variable
         name="creator"
-        select="'Agency for Climate Data'" />
+        select="'DMI, Maps and Basic Data'" />
 
     <xsl:variable
         name="title"
@@ -36,14 +36,10 @@
     <xsl:variable
         name="commentDelimiter"
         select="'#DB=COMMENT#'" />
-        
-    <xsl:variable
-        name="designsystemVersion"
-        select="'8'" />
 
     <xsl:variable
         name="designsystemUrl"
-        select="'https://cdn.dataforsyningen.dk/assets/designsystem/v' || $designsystemVersion" />
+        select="'https://klimadatastyrelsen.github.io/designsystem/assets'" />
         
     <xsl:variable
         name="exitSiteIcon"
@@ -56,7 +52,7 @@
 
     <xsl:variable
         name="highlightjsVersion"
-        select="'11.11.1'" />
+        select="'11.12.0'" />
 
     <xsl:variable
         name="highlightjsStyle"
